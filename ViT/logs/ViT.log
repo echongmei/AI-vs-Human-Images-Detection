@@ -1,0 +1,93 @@
+Training model: ViT
+Config: {'batch_size': 32, 'epochs': 20, 'lr': 0.0001}
+Epoch 1: Train Loss: 0.3486, Train Acc: 0.8464, Train Precision: 0.8524, Train Recall: 0.8380, Train F1: 0.8451
+Epoch 1: Val Loss: 0.3203, Val Acc: 0.8723, Val Precision: 0.8701, Val Recall: 0.8753, Val F1: 0.8727, LR: 0.000100
+Epoch 2: Train Loss: 0.2869, Train Acc: 0.8813, Train Precision: 0.8862, Train Recall: 0.8749, Train F1: 0.8805
+Epoch 2: Val Loss: 0.2580, Val Acc: 0.8918, Val Precision: 0.9042, Val Recall: 0.8764, Val F1: 0.8901, LR: 0.000100
+Epoch 3: Train Loss: 0.2703, Train Acc: 0.8878, Train Precision: 0.8907, Train Recall: 0.8841, Train F1: 0.8874
+Epoch 3: Val Loss: 0.2564, Val Acc: 0.8957, Val Precision: 0.8714, Val Recall: 0.9285, Val F1: 0.8990, LR: 0.000100
+Epoch 4: Train Loss: 0.2544, Train Acc: 0.8955, Train Precision: 0.8969, Train Recall: 0.8938, Train F1: 0.8953
+Epoch 4: Val Loss: 0.2417, Val Acc: 0.9038, Val Precision: 0.8839, Val Recall: 0.9297, Val F1: 0.9062, LR: 0.000100
+Epoch 5: Train Loss: 0.2432, Train Acc: 0.9014, Train Precision: 0.9030, Train Recall: 0.8994, Train F1: 0.9012
+Epoch 5: Val Loss: 0.2331, Val Acc: 0.9071, Val Precision: 0.9028, Val Recall: 0.9124, Val F1: 0.9076, LR: 0.000100
+Epoch 6: Train Loss: 0.2269, Train Acc: 0.9104, Train Precision: 0.9111, Train Recall: 0.9097, Train F1: 0.9104
+Epoch 6: Val Loss: 0.2430, Val Acc: 0.9111, Val Precision: 0.8875, Val Recall: 0.9415, Val F1: 0.9137, LR: 0.000100
+Epoch 7: Train Loss: 0.2089, Train Acc: 0.9175, Train Precision: 0.9186, Train Recall: 0.9163, Train F1: 0.9174
+Epoch 7: Val Loss: 0.2077, Val Acc: 0.9194, Val Precision: 0.9518, Val Recall: 0.8837, Val F1: 0.9165, LR: 0.000100
+Epoch 8: Train Loss: 0.2026, Train Acc: 0.9210, Train Precision: 0.9215, Train Recall: 0.9204, Train F1: 0.9209
+Epoch 8: Val Loss: 0.1826, Val Acc: 0.9332, Val Precision: 0.9389, Val Recall: 0.9267, Val F1: 0.9328, LR: 0.000100
+Epoch 9: Train Loss: 0.1991, Train Acc: 0.9216, Train Precision: 0.9224, Train Recall: 0.9206, Train F1: 0.9215
+Epoch 9: Val Loss: 0.2565, Val Acc: 0.8992, Val Precision: 0.9420, Val Recall: 0.8508, Val F1: 0.8941, LR: 0.000100
+Epoch 10: Train Loss: 0.2091, Train Acc: 0.9168, Train Precision: 0.9182, Train Recall: 0.9152, Train F1: 0.9167
+Epoch 10: Val Loss: 0.2048, Val Acc: 0.9221, Val Precision: 0.9702, Val Recall: 0.8710, Val F1: 0.9179, LR: 0.000100
+Epoch 11: Train Loss: 0.1545, Train Acc: 0.9405, Train Precision: 0.9423, Train Recall: 0.9385, Train F1: 0.9404
+Epoch 11: Val Loss: 0.1532, Val Acc: 0.9423, Val Precision: 0.9571, Val Recall: 0.9261, Val F1: 0.9413, LR: 0.000010
+Epoch 12: Train Loss: 0.1437, Train Acc: 0.9458, Train Precision: 0.9466, Train Recall: 0.9449, Train F1: 0.9457
+Epoch 12: Val Loss: 0.1533, Val Acc: 0.9431, Val Precision: 0.9633, Val Recall: 0.9213, Val F1: 0.9418, LR: 0.000010
+Epoch 13: Train Loss: 0.1367, Train Acc: 0.9485, Train Precision: 0.9489, Train Recall: 0.9480, Train F1: 0.9485
+Epoch 13: Val Loss: 0.1518, Val Acc: 0.9420, Val Precision: 0.9641, Val Recall: 0.9182, Val F1: 0.9406, LR: 0.000010
+Epoch 14: Train Loss: 0.1346, Train Acc: 0.9496, Train Precision: 0.9495, Train Recall: 0.9498, Train F1: 0.9496
+Epoch 14: Val Loss: 0.1807, Val Acc: 0.9256, Val Precision: 0.9812, Val Recall: 0.8678, Val F1: 0.9210, LR: 0.000010
+Epoch 15: Train Loss: 0.1289, Train Acc: 0.9518, Train Precision: 0.9520, Train Recall: 0.9516, Train F1: 0.9518
+Epoch 15: Val Loss: 0.1475, Val Acc: 0.9410, Val Precision: 0.9716, Val Recall: 0.9084, Val F1: 0.9390, LR: 0.000010
+Saved model to ViT/models/ViT.pth
+
+
+
+Training model: vit_dropout
+Config: {'batch_size': 32, 'epochs': 20, 'lr': 0.0001}
+Epoch 1: Train Loss: 0.4643, Train Acc: 0.7750, Train Precision: 0.7777, Train Recall: 0.7702, Train F1: 0.7739
+Epoch 1: Val Loss: 0.4872, Val Acc: 0.7678, Val Precision: 0.7208, Val Recall: 0.8743, Val F1: 0.7901, LR: 0.000100
+Epoch 2: Train Loss: 0.3960, Train Acc: 0.8203, Train Precision: 0.8261, Train Recall: 0.8115, Train F1: 0.8187
+Epoch 2: Val Loss: 0.5582, Val Acc: 0.7243, Val Precision: 0.6962, Val Recall: 0.7960, Val F1: 0.7428, LR: 0.000100
+Epoch 3: Train Loss: 0.3736, Train Acc: 0.8335, Train Precision: 0.8376, Train Recall: 0.8274, Train F1: 0.8325
+Epoch 3: Val Loss: 0.5769, Val Acc: 0.7165, Val Precision: 0.6627, Val Recall: 0.8821, Val F1: 0.7568, LR: 0.000100
+Epoch 4: Train Loss: 0.3465, Train Acc: 0.8484, Train Precision: 0.8511, Train Recall: 0.8446, Train F1: 0.8479
+Epoch 4: Val Loss: 0.5743, Val Acc: 0.7483, Val Precision: 0.7023, Val Recall: 0.8618, Val F1: 0.7739, LR: 0.000100
+Saved model to ViT/models/vit_dropout.pth
+
+
+
+Training model: vit_dropout2
+Config: {'batch_size': 32, 'epochs': 20, 'lr': 0.0001}
+Epoch 1: Train Loss: 0.4635, Train Acc: 0.7747, Train Precision: 0.7755, Train Recall: 0.7734, Train F1: 0.7744
+Epoch 1: Val Loss: 0.5790, Val Acc: 0.7194, Val Precision: 0.6659, Val Recall: 0.8809, Val F1: 0.7585, LR: 0.000100
+Epoch 2: Train Loss: 0.3905, Train Acc: 0.8228, Train Precision: 0.8264, Train Recall: 0.8172, Train F1: 0.8218
+Epoch 2: Val Loss: 0.6378, Val Acc: 0.6954, Val Precision: 0.6390, Val Recall: 0.8982, Val F1: 0.7468, LR: 0.000100
+Epoch 3: Train Loss: 0.3954, Train Acc: 0.8210, Train Precision: 0.8268, Train Recall: 0.8121, Train F1: 0.8194
+Epoch 3: Val Loss: 0.5661, Val Acc: 0.7245, Val Precision: 0.6725, Val Recall: 0.8752, Val F1: 0.7605, LR: 0.000100
+Epoch 4: Train Loss: 0.3721, Train Acc: 0.8329, Train Precision: 0.8383, Train Recall: 0.8248, Train F1: 0.8315
+Epoch 4: Val Loss: 0.5752, Val Acc: 0.7184, Val Precision: 0.6618, Val Recall: 0.8932, Val F1: 0.7603, LR: 0.000100
+Epoch 5: Train Loss: 0.3434, Train Acc: 0.8486, Train Precision: 0.8521, Train Recall: 0.8436, Train F1: 0.8478
+Epoch 5: Val Loss: 0.5113, Val Acc: 0.7667, Val Precision: 0.7271, Val Recall: 0.8537, Val F1: 0.7853, LR: 0.000100
+Epoch 6: Train Loss: 0.3311, Train Acc: 0.8563, Train Precision: 0.8581, Train Recall: 0.8538, Train F1: 0.8559
+Epoch 6: Val Loss: 0.5032, Val Acc: 0.7775, Val Precision: 0.7541, Val Recall: 0.8236, Val F1: 0.7873, LR: 0.000100
+Epoch 7: Train Loss: 0.3365, Train Acc: 0.8536, Train Precision: 0.8563, Train Recall: 0.8498, Train F1: 0.8530
+Epoch 7: Val Loss: 0.4982, Val Acc: 0.7530, Val Precision: 0.8313, Val Recall: 0.6349, Val F1: 0.7199, LR: 0.000100
+Epoch 8: Train Loss: 0.3369, Train Acc: 0.8531, Train Precision: 0.8588, Train Recall: 0.8451, Train F1: 0.8519
+Epoch 8: Val Loss: 0.4685, Val Acc: 0.7979, Val Precision: 0.7660, Val Recall: 0.8580, Val F1: 0.8094, LR: 0.000100
+Epoch 9: Train Loss: 0.3257, Train Acc: 0.8575, Train Precision: 0.8621, Train Recall: 0.8512, Train F1: 0.8566
+Epoch 9: Val Loss: 0.5302, Val Acc: 0.7563, Val Precision: 0.6990, Val Recall: 0.9004, Val F1: 0.7870, LR: 0.000100
+Epoch 10: Train Loss: 0.3183, Train Acc: 0.8627, Train Precision: 0.8647, Train Recall: 0.8600, Train F1: 0.8623
+Epoch 10: Val Loss: 0.4878, Val Acc: 0.7724, Val Precision: 0.7188, Val Recall: 0.8951, Val F1: 0.7973, LR: 0.000100
+Epoch 11: Train Loss: 0.2678, Train Acc: 0.8866, Train Precision: 0.8905, Train Recall: 0.8815, Train F1: 0.8860
+Epoch 11: Val Loss: 0.4165, Val Acc: 0.8167, Val Precision: 0.7890, Val Recall: 0.8647, Val F1: 0.8251, LR: 0.000010
+Epoch 12: Train Loss: 0.2524, Train Acc: 0.8944, Train Precision: 0.8976, Train Recall: 0.8905, Train F1: 0.8940
+Epoch 12: Val Loss: 0.4120, Val Acc: 0.8191, Val Precision: 0.7969, Val Recall: 0.8567, Val F1: 0.8257, LR: 0.000010
+Epoch 13: Train Loss: 0.2425, Train Acc: 0.8981, Train Precision: 0.9007, Train Recall: 0.8949, Train F1: 0.8978
+Epoch 13: Val Loss: 0.4133, Val Acc: 0.8196, Val Precision: 0.7803, Val Recall: 0.8898, Val F1: 0.8315, LR: 0.000010
+Epoch 14: Train Loss: 0.2357, Train Acc: 0.9024, Train Precision: 0.9045, Train Recall: 0.8997, Train F1: 0.9021
+Epoch 14: Val Loss: 0.3956, Val Acc: 0.8252, Val Precision: 0.7971, Val Recall: 0.8724, Val F1: 0.8331, LR: 0.000010
+Epoch 15: Train Loss: 0.2289, Train Acc: 0.9057, Train Precision: 0.9073, Train Recall: 0.9037, Train F1: 0.9055
+Epoch 15: Val Loss: 0.3875, Val Acc: 0.8309, Val Precision: 0.7981, Val Recall: 0.8859, Val F1: 0.8397, LR: 0.000010
+Epoch 16: Train Loss: 0.2245, Train Acc: 0.9070, Train Precision: 0.9088, Train Recall: 0.9049, Train F1: 0.9068
+Epoch 16: Val Loss: 0.3790, Val Acc: 0.8339, Val Precision: 0.8131, Val Recall: 0.8672, Val F1: 0.8392, LR: 0.000010
+Epoch 17: Train Loss: 0.2201, Train Acc: 0.9090, Train Precision: 0.9109, Train Recall: 0.9067, Train F1: 0.9088
+Epoch 17: Val Loss: 0.3792, Val Acc: 0.8340, Val Precision: 0.7964, Val Recall: 0.8974, Val F1: 0.8439, LR: 0.000010
+Epoch 18: Train Loss: 0.2154, Train Acc: 0.9115, Train Precision: 0.9121, Train Recall: 0.9107, Train F1: 0.9114
+Epoch 18: Val Loss: 0.3758, Val Acc: 0.8381, Val Precision: 0.8062, Val Recall: 0.8903, Val F1: 0.8462, LR: 0.000010
+Epoch 19: Train Loss: 0.2118, Train Acc: 0.9129, Train Precision: 0.9143, Train Recall: 0.9112, Train F1: 0.9128
+Epoch 19: Val Loss: 0.3633, Val Acc: 0.8425, Val Precision: 0.8118, Val Recall: 0.8918, Val F1: 0.8499, LR: 0.000010
+Epoch 20: Train Loss: 0.2097, Train Acc: 0.9149, Train Precision: 0.9164, Train Recall: 0.9132, Train F1: 0.9148
+Epoch 20: Val Loss: 0.3396, Val Acc: 0.8530, Val Precision: 0.8532, Val Recall: 0.8528, Val F1: 0.8530, LR: 0.000010
+Saved model to ViT/models/vit_dropout2.pth
