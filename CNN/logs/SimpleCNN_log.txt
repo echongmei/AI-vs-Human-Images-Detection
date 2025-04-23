@@ -1,0 +1,8 @@
+[SimpleCNN] Epoch 1/20 — Train Loss: 0.6828, Train Acc: 0.5412 | Val Acc: 0.5743, Val Precision: 0.5424, Val Recall: 0.9500, Val F1: 0.6905, LR: 0.001000
+[SimpleCNN] Epoch 2/20 — Train Loss: 0.6841, Train Acc: 0.5406 | Val Acc: 0.5782, Val Precision: 0.5450, Val Recall: 0.9477, Val F1: 0.6920, LR: 0.001000
+[SimpleCNN] Epoch 3/20 — Train Loss: 0.6833, Train Acc: 0.5406 | Val Acc: 0.5734, Val Precision: 0.5417, Val Recall: 0.9526, Val F1: 0.6907, LR: 0.001000
+[SimpleCNN] Epoch 4/20 — Train Loss: 0.6846, Train Acc: 0.5381 | Val Acc: 0.5739, Val Precision: 0.5421, Val Recall: 0.9505, Val F1: 0.6904, LR: 0.001000
+[SimpleCNN] Epoch 5/20 — Train Loss: 0.6856, Train Acc: 0.5369 | Val Acc: 0.5723, Val Precision: 0.5411, Val Recall: 0.9522, Val F1: 0.6901, LR: 0.000100
+[SimpleCNN] Epoch 6/20 — Train Loss: 0.6837, Train Acc: 0.5382 | Val Acc: 0.5754, Val Precision: 0.5429, Val Recall: 0.9530, Val F1: 0.6918, LR: 0.000100
+[SimpleCNN] Epoch 7/20 — Train Loss: 0.6858, Train Acc: 0.5377 | Val Acc: 0.5734, Val Precision: 0.5418, Val Recall: 0.9510, Val F1: 0.6903, LR: 0.000100
+[SimpleCNN] Epoch 8/20 — Train Loss: 0.6847, Train Acc: 0.5386 | Val Acc: 0.5772, Val Precision: 0.5443, Val Recall: 0.9487, Val F1: 0.6917, LR: 0.000100

@@ -1,0 +1,21 @@
+[CNN] Epoch 1/20 — Train Loss: 0.5025, Train Acc: 0.8711 | Val Acc: 0.9039, Val Precision: 0.8585, Val Recall: 0.9672, Val F1: 0.9096, LR: 0.001000
+[CNN] Epoch 2/20 — Train Loss: 0.2990, Train Acc: 0.8871 | Val Acc: 0.9094, Val Precision: 0.8889, Val Recall: 0.9358, Val F1: 0.9118, LR: 0.001000
+[CNN] Epoch 3/20 — Train Loss: 0.2739, Train Acc: 0.8976 | Val Acc: 0.9224, Val Precision: 0.9232, Val Recall: 0.9215, Val F1: 0.9223, LR: 0.001000
+[CNN] Epoch 4/20 — Train Loss: 0.2621, Train Acc: 0.8979 | Val Acc: 0.9282, Val Precision: 0.9323, Val Recall: 0.9235, Val F1: 0.9279, LR: 0.001000
+[CNN] Epoch 5/20 — Train Loss: 0.2463, Train Acc: 0.9081 | Val Acc: 0.9133, Val Precision: 0.8665, Val Recall: 0.9772, Val F1: 0.9185, LR: 0.001000
+[CNN] Epoch 6/20 — Train Loss: 0.1889, Train Acc: 0.9303 | Val Acc: 0.9463, Val Precision: 0.9305, Val Recall: 0.9647, Val F1: 0.9473, LR: 0.000100
+[CNN] Epoch 7/20 — Train Loss: 0.1782, Train Acc: 0.9334 | Val Acc: 0.9501, Val Precision: 0.9345, Val Recall: 0.9680, Val F1: 0.9510, LR: 0.000100
+[CNN] Epoch 8/20 — Train Loss: 0.1720, Train Acc: 0.9371 | Val Acc: 0.9530, Val Precision: 0.9496, Val Recall: 0.9568, Val F1: 0.9532, LR: 0.000100
+[CNN] Epoch 9/20 — Train Loss: 0.1645, Train Acc: 0.9403 | Val Acc: 0.9480, Val Precision: 0.9376, Val Recall: 0.9598, Val F1: 0.9486, LR: 0.000100
+[CNN] Epoch 10/20 — Train Loss: 0.1569, Train Acc: 0.9454 | Val Acc: 0.9532, Val Precision: 0.9371, Val Recall: 0.9715, Val F1: 0.9540, LR: 0.000100
+[CNN] Epoch 11/20 — Train Loss: 0.1454, Train Acc: 0.9480 | Val Acc: 0.9533, Val Precision: 0.9423, Val Recall: 0.9659, Val F1: 0.9539, LR: 0.000010
+[CNN] Epoch 12/20 — Train Loss: 0.1456, Train Acc: 0.9497 | Val Acc: 0.9556, Val Precision: 0.9450, Val Recall: 0.9675, Val F1: 0.9561, LR: 0.000010
+[CNN] Epoch 13/20 — Train Loss: 0.1430, Train Acc: 0.9503 | Val Acc: 0.9552, Val Precision: 0.9392, Val Recall: 0.9734, Val F1: 0.9560, LR: 0.000010
+[CNN] Epoch 14/20 — Train Loss: 0.1422, Train Acc: 0.9506 | Val Acc: 0.9566, Val Precision: 0.9449, Val Recall: 0.9697, Val F1: 0.9572, LR: 0.000010
+[CNN] Epoch 15/20 — Train Loss: 0.1436, Train Acc: 0.9490 | Val Acc: 0.9559, Val Precision: 0.9470, Val Recall: 0.9659, Val F1: 0.9563, LR: 0.000010
+[CNN] Epoch 16/20 — Train Loss: 0.1391, Train Acc: 0.9511 | Val Acc: 0.9565, Val Precision: 0.9477, Val Recall: 0.9662, Val F1: 0.9569, LR: 0.000001
+[CNN] Epoch 17/20 — Train Loss: 0.1397, Train Acc: 0.9512 | Val Acc: 0.9557, Val Precision: 0.9448, Val Recall: 0.9680, Val F1: 0.9563, LR: 0.000001
+[CNN] Epoch 18/20 — Train Loss: 0.1370, Train Acc: 0.9517 | Val Acc: 0.9568, Val Precision: 0.9445, Val Recall: 0.9707, Val F1: 0.9574, LR: 0.000001
+[CNN] Epoch 19/20 — Train Loss: 0.1414, Train Acc: 0.9507 | Val Acc: 0.9567, Val Precision: 0.9484, Val Recall: 0.9660, Val F1: 0.9571, LR: 0.000001
+[CNN] Epoch 20/20 — Train Loss: 0.1410, Train Acc: 0.9513 | Val Acc: 0.9548, Val Precision: 0.9509, Val Recall: 0.9592, Val F1: 0.9550, LR: 0.000001
+Total training time for CNN: 1787 minutes 41 seconds
