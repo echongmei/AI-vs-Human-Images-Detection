@@ -12,13 +12,16 @@ You can access and download the dataset from the following Kaggle link:
 
 ## Model Analysis
 
-# CNN
+### CNN
 The model training/validation took a total training time of 1787 minutes 41 seconds.
-# ViT
+### ViT
 The model training/validation for Vit without Dropout took a total training time of 1158 min 53 sec. The model training/validation for Vit with Dropout took a total training time of 725 min 14 sec
-# SVM
+### SVM
 The model training/validation took a total training time of 4461.6 minutes.
 
-## Testing model
+## Run models:
 The testing dataset did not provide the ground truth label. To determine how well the three models performed, an evaluation was done by comparing the predictions of each model.
-To run the model on the testing dataset, make sure to download the folder test_data_v2 from the above Kaggle link. Run all the cells to see the prediction of each model. 
+To run the model on the testing dataset, 
+1) make sure to download the folder test_data_v2 from the above Kaggle link.
+2) Open "test_models.ipynb".
+3) Run all the cells to see the prediction of each model. 
