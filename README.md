@@ -9,3 +9,16 @@ The dataset used in this project is the **"Detect AI vs Human Generated Images"*
 ### Dataset Link
 You can access and download the dataset from the following Kaggle link:
 [Detect AI vs Human Generated Images Dataset](https://www.kaggle.com/datasets/97c52dbae208af8189b94d549ab0f2dfd90c3f5b14700d8506ba358d1a2d5c6f?_gl=1*1bb090g*_ga*MjA2OTUzNjUzNS4xNzM4MTAwNzc4*_ga_T7QHS60L4Q*MTc0NTQyNDE4NS4xNy4xLjE3NDU0MjQxOTEuMC4wLjA)
+
+## Model Analysis
+
+# CNN
+The model training/validation took a total training time of 1787 minutes 41 seconds.
+# ViT
+The model training/validation for Vit without Dropout took a total training time of 1158 min 53 sec. The model training/validation for Vit with Dropout took a total training time of 725 min 14 sec
+# SVM
+The model training/validation took a total training time of 4461.6 minutes.
+
+## Testing model
+The testing dataset did not provide the ground truth label. To determine how well the three models performed, an evaluation was done by comparing the predictions of each model.
+To run the model on the testing dataset, make sure to download the folder test_data_v2 from the above Kaggle link. Run all the cells to see the prediction of each model. 
