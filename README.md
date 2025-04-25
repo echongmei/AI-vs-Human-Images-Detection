@@ -17,11 +17,11 @@ The model training/validation took a total training time of 1787 minutes 41 seco
 ### ViT
 The model training/validation for Vit without Dropout took a total training time of 1158 min 53 sec. The model training/validation for Vit with Dropout took a total training time of 725 min 14 sec
 ### SVM
-The model training/validation took a total training time of 4461.6 minutes.
+RandomizedSearch was used to hypertune the parameters of the SVM model. The hyperparameter tuning process required a total training time of 4461.6 minutes. Once the optimal parameters were identified, the final SVM model used for training and evaluation was trained in 468.21 minutes.
 
 ## Run models:
 The testing dataset did not provide the ground truth label. To determine how well the three models performed, an evaluation was done by comparing the predictions of each model.
 To run the model on the testing dataset, 
-1) make sure to download the folder test_data_v2 from the above Kaggle link.
+1) Make sure to download the folder test_data_v2 from the above Kaggle link.
 2) Open "test_models.ipynb".
-3) Run all the cells to see the prediction of each model. 
+3) Run all the cells to see the prediction from each model and how each model's prediction differs from the other.  
