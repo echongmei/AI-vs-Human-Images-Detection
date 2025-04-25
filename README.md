@@ -23,5 +23,7 @@ RandomizedSearch was used to hypertune the parameters of the SVM model. The hype
 The testing dataset did not provide the ground truth label. To determine how well the three models performed, an evaluation was done by comparing the predictions of each model.
 To run the model on the testing dataset, 
 1) Make sure to download the folder test_data_v2 from the above Kaggle link.
-2) Open "test_models.ipynb".
-3) Run all the cells to see the prediction from each model and how each model's prediction differs from the other.  
+2) Download pretrained SVM components at link: https://drive.google.com/drive/folders/10mvbi4XMnYl5iKk2dmS0fI21Q3EiVVm4?usp=drive_link
+3) After downloading, place them in the `SVM/models/` directory
+4) Open "test_models.ipynb".
+5) Run all the cells to see the prediction from each model and how each model's prediction differs from the other.  
